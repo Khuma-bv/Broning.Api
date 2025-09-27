@@ -13,10 +13,10 @@ Broning is a web application for booking services and managing providers. The pr
 
 ## Technologies
 
-- **Backend:** ASP.NET Core 8.0  
+- **Backend:** ASP.NET Core 9.0  
 - **Database:** PostgreSQL  
 - **ORM:** Entity Framework Core  
-- **Frontend:** Razor Pages / HTML / CSS / Bootstrap  
+- **Frontend:** 
 - **Version Control:** Git, GitHub  
 
 ## Installation and Setup

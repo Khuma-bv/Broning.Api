@@ -1,0 +1,31 @@
+# Visual Studio
+.vs/
+
+# Build results
+bin/
+obj/
+Debug/
+Release/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet packages
+*.nupkg
+*.snupkg
+packages/
+.nuget/
+
+# Logs
+*.log
+
+# Rider
+.idea/
+
+# Others
+*.vsix
+*.dbmdl
+*.pdb
